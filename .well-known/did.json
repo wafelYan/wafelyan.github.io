@@ -1,0 +1,28 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "did:web:wafelyan.github.io",
+  "verificationMethod": [
+    {
+      "id": "did:web:wafelyan.github.io#key-1",
+      "type": "Multikey",
+      "controller": "did:web:wafelyan.github.io",
+      "publicKeyMultibase": "z6MkrLJW2fktAXK11Tf1AHSAzuoVjkczaYWUB2HnsdKMsCuN"
+    }
+  ],
+  "authentication": [
+    "did:web:wafelyan.github.io#key-1"
+  ],
+  "assertionMethod": [
+    "did:web:wafelyan.github.io#key-1"
+  ],
+  "service": [
+    {
+      "id": "did:web:wafelyan.github.io#profile",
+      "type": "LinkedDomains",
+      "serviceEndpoint": "https://wafelyan.github.io/"
+    }
+  ]
+}

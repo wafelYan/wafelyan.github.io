@@ -1,0 +1,13 @@
+{
+  "names": {
+    "wafel": "4c21d58b274a3de2293402e95c43d314b5bc8a6e4328cb227e32ccc549f6da47"
+  },
+  "relays": {
+    "4c21d58b274a3de2293402e95c43d314b5bc8a6e4328cb227e32ccc549f6da47": [
+      "wss://relay.damus.io",
+      "wss://nos.lol",
+      "wss://relay.nostr.band",
+      "wss://relay.primal.net"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "pubkey": "4c21d58b274a3de2293402e95c43d314b5bc8a6e4328cb227e32ccc549f6da47",
+  "created_at": 1798243533,
+  "kind": 0,
+  "tags": [],
+  "content": "{\"name\":\"wafel\",\"display_name\":\"Wafel Yan\",\"about\":\"Freelance web designer in San Diego, CA. Self-declared identity: did:web:wafelyan.github.io\",\"nip05\":\"wafel@wafelyan.github.io\",\"website\":\"https://wafelyan.github.io/\"}",
+  "id": "1ba6690339dedd8b0c246c8b3d0e9366ffdec94b898556287e89295295256c05",
+  "sig": "PLACEHOLDER"
+}

@@ -23,6 +23,11 @@
       "id": "did:web:wafelyan.github.io#profile",
       "type": "LinkedDomains",
       "serviceEndpoint": "https://wafelyan.github.io/"
+    },
+    {
+      "id": "did:web:wafelyan.github.io#nostr",
+      "type": "Nostr",
+      "serviceEndpoint": "npub1fssatze8fg77y2f5qt54cs7nzj6meznwgv5vkgn7xtxv2j0kmfrsgjxv9c"
     }
   ]
 }
